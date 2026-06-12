@@ -1,0 +1,8 @@
+2026-06-11 10:34:19.739 [warning] Skipping optional @vscode/policy-watcher native helper because its binding is missing.
+2026-06-11 10:34:19.739 [info] Started AgentDaemon with PID 17064
+2026-06-11 10:34:19.814 [info] [CSS_DEV] DONE, 258 css modules (73ms)
+2026-06-11 10:34:19.886 [info] update#setState disabled
+2026-06-11 10:34:24.354 [warning] Skipping optional @vscode/policy-watcher native helper because its binding is missing.
+2026-06-11 13:47:41.070 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-11 20:08:31.761 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-11 20:33:55.347 [error] Blocked vscode-webview request vscode-webview://1pa4s92ubr8kab1479a0q8n30q8l005cdgdffrncdpi30asra5dr/index.html?id=141140cb-3c94-4876-889e-84168c2e57bc&origin=141140cb-3c94-4876-889e-84168c2e57bc&swVersion=4&extensionId=&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app&disableServiceWorker=true

@@ -1,0 +1,31 @@
+{
+  "name": "agentide",
+  "version": "1.90.0",
+  "description": "AgentIDE - Autonomous Coding Environment Desktop IDE",
+  "main": "./out/main.js",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "AgentIDE Team",
+    "email": "engineering@agentide.dev"
+  },
+  "scripts": {
+    "test": "mocha out/test",
+    "build": "gulp compile",
+    "watch": "gulp watch",
+    "compile": "tsc",
+    "electron": "electron ."
+  },
+  "dependencies": {
+    "electron": "^30.0.0",
+    "minimist": "^1.2.8",
+    "semver": "^7.6.0",
+    "vscode-ripgrep": "^1.15.9",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-tsb": "^4.0.5",
+    "typescript": "^5.4.5"
+  }
+}

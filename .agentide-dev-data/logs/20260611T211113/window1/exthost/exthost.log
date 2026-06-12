@@ -1,0 +1,36 @@
+2026-06-11 21:11:20.923 [info] Extension host with pid 17756 started
+2026-06-11 21:11:20.923 [info] Skipping acquiring lock for c:\Users\DaRkAngeL\Desktop\ide\AgentIDE\.agentide-dev-data\User\workspaceStorage\62d8b2ab705a34164f9de5b3245699f5.
+2026-06-11 21:11:20.936 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-11 21:11:21.029 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-06-11 21:11:21.037 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-06-11 21:11:21.158 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-06-11 21:11:21.308 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-11 21:11:21.411 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.openRepositoryInParentFolders', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:11:21.411 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.showProgress', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:11:21.478 [info] Eager extensions activated
+2026-06-11 21:11:21.482 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-11 21:11:21.485 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-11 21:11:22.926 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-11 21:12:32.884 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-11 21:12:32.958 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-11 21:12:33.045 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-06-11 21:12:33.422 [info] ExtensionService#_doActivateExtension vscode.vscode-colorize-perf-tests, startup: false, activationEvent: 'onLanguage:json'
+2026-06-11 21:12:33.424 [info] ExtensionService#_doActivateExtension vscode.vscode-colorize-tests, startup: false, activationEvent: 'onLanguage:json'
+2026-06-11 21:13:10.711 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:10.711 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:11.000 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:11.000 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:16.716 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:16.716 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:35.403 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:35.403 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:35.507 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:13:35.507 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:20:18.559 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:20:18.559 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:20:19.155 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:20:19.155 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:21:09.410 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:21:09.411 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:21:09.991 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.enabled', provide the URI of a resource or 'null' for any resource.
+2026-06-11 21:21:09.991 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.blame.statusBarItem.template', provide the URI of a resource or 'null' for any resource.

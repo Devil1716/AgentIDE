@@ -1,0 +1,5 @@
+2026-06-11 20:56:25.514 [warning] Skipping optional @vscode/policy-watcher native helper because its binding is missing.
+2026-06-11 20:56:25.514 [info] Started AgentDaemon with PID 1740
+2026-06-11 20:56:25.656 [info] [CSS_DEV] DONE, 258 css modules (139ms)
+2026-06-11 20:56:25.797 [info] update#setState disabled
+2026-06-11 20:56:31.224 [warning] Skipping optional @vscode/policy-watcher native helper because its binding is missing.

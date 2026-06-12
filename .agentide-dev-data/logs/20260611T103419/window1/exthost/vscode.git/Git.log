@@ -1,0 +1,55 @@
+2026-06-11 10:34:37.692 [info] [main] Log level: Info
+2026-06-11 10:34:37.692 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-06-11 10:34:37.692 [info] [main] Using git "2.53.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-06-11 10:34:37.692 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-11 10:34:37.745 [info] > git rev-parse --show-toplevel [58ms]
+2026-06-11 10:34:37.745 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:38.271 [info] > git rev-parse --show-toplevel [521ms]
+2026-06-11 10:34:38.271 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:38.899 [info] > git rev-parse --show-toplevel [48ms]
+2026-06-11 10:34:38.899 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:38.950 [info] > git rev-parse --show-toplevel [47ms]
+2026-06-11 10:34:38.950 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.001 [info] > git rev-parse --show-toplevel [47ms]
+2026-06-11 10:34:39.001 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.053 [info] > git rev-parse --show-toplevel [48ms]
+2026-06-11 10:34:39.053 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.108 [info] > git rev-parse --show-toplevel [50ms]
+2026-06-11 10:34:39.108 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.160 [info] > git rev-parse --show-toplevel [48ms]
+2026-06-11 10:34:39.160 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.209 [info] > git rev-parse --show-toplevel [45ms]
+2026-06-11 10:34:39.209 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 10:34:39.261 [info] > git rev-parse --show-toplevel [48ms]
+2026-06-11 10:34:39.312 [info] > git rev-parse --git-dir --git-common-dir [45ms]
+2026-06-11 10:34:39.320 [info] [Model][openRepository] Opened repository: c:\Users\DaRkAngeL\Desktop\ide\AgentIDE\vscode-source
+2026-06-11 10:34:39.322 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-11 10:34:40.328 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [993ms]
+2026-06-11 10:34:40.328 [info] > git config --get commit.template [1000ms]
+2026-06-11 10:34:40.811 [info] > git status -z -uall [476ms]
+2026-06-11 10:34:40.812 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [470ms]
+2026-06-11 10:34:41.948 [info] > git config --get commit.template [1125ms]
+2026-06-11 10:34:42.577 [info] > git check-ignore -v -z --stdin [624ms]
+2026-06-11 10:34:42.629 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [62ms]
+2026-06-11 10:34:42.691 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [54ms]
+2026-06-11 10:34:42.728 [info] > git status -z -uall [95ms]
+2026-06-11 10:34:48.816 [info] > git check-ignore -v -z --stdin [92ms]
+2026-06-11 10:34:49.957 [info] > git check-ignore -v -z --stdin [65ms]
+2026-06-11 10:53:30.822 [info] > git rev-parse --show-toplevel [56ms]
+2026-06-11 10:53:30.823 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:38:56.710 [info] > git config --get commit.template [106ms]
+2026-06-11 20:38:56.719 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [94ms]
+2026-06-11 20:38:56.851 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [103ms]
+2026-06-11 20:38:56.931 [info] > git status -z -uall [199ms]
+2026-06-11 20:39:02.130 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [123ms]
+2026-06-11 20:39:02.133 [info] > git config --get commit.template [137ms]
+2026-06-11 20:39:02.249 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [104ms]
+2026-06-11 20:39:02.328 [info] > git status -z -uall [190ms]
+2026-06-11 20:39:07.472 [info] > git config --get commit.template [121ms]
+2026-06-11 20:39:07.482 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [124ms]
+2026-06-11 20:39:07.672 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [174ms]
+2026-06-11 20:39:07.740 [info] > git status -z -uall [251ms]
+2026-06-11 20:39:12.858 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [93ms]
+2026-06-11 20:39:12.859 [info] > git config --get commit.template [101ms]
+2026-06-11 20:39:12.955 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [81ms]
+2026-06-11 20:39:13.040 [info] > git status -z -uall [176ms]

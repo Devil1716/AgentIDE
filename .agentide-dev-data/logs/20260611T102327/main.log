@@ -1,0 +1,5 @@
+2026-06-11 10:23:28.350 [warning] Skipping optional @vscode/policy-watcher native helper because its binding is missing.
+2026-06-11 10:23:28.351 [info] Started AgentDaemon with PID 35732
+2026-06-11 10:23:28.351 [error] [CSS_DEV] FAILED to compute CSS data A system error occurred (spawn C:\Users\DaRkAngeL\Desktop\ide\AgentIDE\vscode-source\node_modules\@vscode\ripgrep\bin\rg.exe ENOENT)
+2026-06-11 10:23:28.351 [info] update#setState disabled
+2026-06-11 10:23:28.351 [info] [CSS_DEV] DONE, 0 css modules (129ms)

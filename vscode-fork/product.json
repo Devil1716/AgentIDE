@@ -1,0 +1,31 @@
+{
+  "nameShort": "AgentIDE",
+  "nameLong": "AgentIDE",
+  "applicationName": "agentide",
+  "dataFolderName": ".agentide",
+  "win32AppId": "{{7F24C24F-5D9E-43A8-A2FE-9BAEC9E92BE4}}",
+  "win32DirName": "AgentIDE",
+  "win32NameVersion": "AgentIDE",
+  "win32RegValueName": "AgentIDE",
+  "win32AppUserModelId": "AgentIDE.AgentIDE",
+  "win32ShellNameShort": "AgentIDE",
+  "darwinBundleIdentifier": "com.agentide.app",
+  "executableName": "agentide",
+  "licenseName": "MIT",
+  "version": "1.90.0",
+  "commit": "a34c24e8e50bc9fa774e1d35a50785122ea36fca",
+  "date": "2026-06-02T22:00:00.000Z",
+  "urlProtocol": "agentide",
+  "updateUrl": "https://update.agentide.dev",
+  "downloadUrl": "https://agentide.dev/download",
+  "releaseNotesUrl": "https://agentide.dev/releases",
+  "twitterUrl": "https://twitter.com/agentide",
+  "documentationUrl": "https://agentide.dev/docs",
+  "requestFeatureUrl": "https://github.com/agentide/agentide/issues",
+  "reportIssueUrl": "https://github.com/agentide/agentide/issues/new",
+  "extensionsGallery": {
+    "serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
+    "cacheUrl": "https://vscode.blob.core.windows.net/gallery/index",
+    "itemUrl": "https://marketplace.visualstudio.com/items"
+  }
+}

@@ -1,0 +1,43 @@
+2026-06-11 20:48:43.415 [info] [main] Log level: Info
+2026-06-11 20:48:43.416 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-06-11 20:48:43.416 [info] [main] Using git "2.53.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-06-11 20:48:43.416 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-11 20:48:43.416 [info] > git rev-parse --show-toplevel [640ms]
+2026-06-11 20:48:43.416 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.482 [info] > git rev-parse --show-toplevel [73ms]
+2026-06-11 20:48:43.482 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.561 [info] > git rev-parse --show-toplevel [73ms]
+2026-06-11 20:48:43.561 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.639 [info] > git rev-parse --show-toplevel [72ms]
+2026-06-11 20:48:43.639 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.713 [info] > git rev-parse --show-toplevel [67ms]
+2026-06-11 20:48:43.713 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.787 [info] > git rev-parse --show-toplevel [68ms]
+2026-06-11 20:48:43.788 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.862 [info] > git rev-parse --show-toplevel [69ms]
+2026-06-11 20:48:43.862 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:43.935 [info] > git rev-parse --show-toplevel [67ms]
+2026-06-11 20:48:43.935 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:44.011 [info] > git rev-parse --show-toplevel [72ms]
+2026-06-11 20:48:44.011 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:44.088 [info] > git rev-parse --show-toplevel [69ms]
+2026-06-11 20:48:44.088 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:48:44.167 [info] > git rev-parse --show-toplevel [72ms]
+2026-06-11 20:48:44.249 [info] > git rev-parse --git-dir --git-common-dir [73ms]
+2026-06-11 20:48:44.264 [info] [Model][openRepository] Opened repository: c:\Users\DaRkAngeL\Desktop\ide\AgentIDE\vscode-source
+2026-06-11 20:48:44.268 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-11 20:48:44.358 [info] > git config --get commit.template [80ms]
+2026-06-11 20:48:44.367 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [81ms]
+2026-06-11 20:48:44.464 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [77ms]
+2026-06-11 20:48:44.544 [info] > git status -z -uall [167ms]
+2026-06-11 20:48:46.248 [info] > git for-each-ref --format %(refname) %(objectname) %(*objectname) refs/tags [1674ms]
+2026-06-11 20:48:46.248 [info] > git config --get commit.template [1686ms]
+2026-06-11 20:48:46.974 [info] > git status -z -uall [720ms]
+2026-06-11 20:48:46.975 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [714ms]
+2026-06-11 20:48:46.994 [info] > git check-ignore -v -z --stdin [683ms]
+2026-06-11 20:51:30.671 [info] > git rev-parse --show-toplevel [121ms]
+2026-06-11 20:51:30.671 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:51:30.781 [info] > git rev-parse --show-toplevel [102ms]
+2026-06-11 20:51:30.781 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-11 20:52:31.618 [info] > git rev-parse --show-toplevel [93ms]
+2026-06-11 20:52:31.618 [info] fatal: not a git repository (or any of the parent directories): .git
